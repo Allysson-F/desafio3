@@ -26,3 +26,12 @@ class Heroi {
         console.log(`O ${this.tipo} atacou usando ${ataque}`);
     }
 }
+
+const heroi1 = new Heroi('Aragorn', 87, 'guerreiro');
+heroi1.atacar();
+const heroi2 = new Heroi('Gandalf', 2019, 'mago');
+heroi2.atacar();
+const heroi3 = new Heroi('Bruce Lee', 32, 'monge');
+heroi3.atacar();
+const heroi4 = new Heroi('Naruto', 17, 'ninja');
+heroi4.atacar();
